@@ -82,7 +82,7 @@ restaurant-website/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/ohvickie/victory's-tray.git
+git clone https://github.com/OhVickie/Victorys-Tray.git
 ```
 
 ### 2. Open the Project
