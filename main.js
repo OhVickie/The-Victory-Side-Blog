@@ -1,24 +1,41 @@
+/**I need to validate the name field, email field and that the inquiry has a certain number of characters */
+/*Will I have three methods? validateEmail, validateFullName, validateInquiry 
+or would I use the default built-in browser validation
+It already works for email*/
 
-function validation(){
-    let name = document.getElementById("name").value;
+
+const form = document.getElementById("myform");
+let text;
+
+
+form.addEventListener("submit", (e) => {
+    e.preventDefault();
+    validation();
+})
+
+
+/* function validateEmail() {
+    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
     let email = document.getElementById("email").value;
-    let inquiry = document.getElementById("inquiry").value;
-    let errorMessage = document.getElementById("error-message");
-    let text;
+    let emailErrorMessage = document.getElementById("email-error-message");
 
-    errorMessage.style.padding = "1rem";
-
-    if (name.length < 5){
-        text = "Please enter valid name";
-    }
-    else if (email.indexOf("@") == -1 || email.length < 6){
+    if (email !== emailPattern) {
         text = "Please enter valid email";
     }
-    else if (inquiry.length > 200){
+    emailErrorMessage.innerHTML = text;
+} */
+
+
+function validation() {
+    /* let inquiry = document.getElementById("inquiry").value;
+    let errorMessage = document.getElementById("error-message");
+
+    errorMessage.style.padding = ".8rem"; */
+    /* if (inquiry.length > 200) {
         text = "Please enter valid inquiry";
     }
 
-    errorMessage.innerHTML = text;
+    errorMessage.innerHTML = text; */
 
     alert("Form Submitted Successfully!");
     return true;

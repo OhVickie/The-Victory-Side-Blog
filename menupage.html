@@ -1,13 +1,14 @@
 <html>
+
 <head>
 	<title>The Victory Side</title>
-	<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+		integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
 	<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+	<link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
 	<link href="https://fonts.googleapis.com/css2?family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
 	<link rel="stylesheet" type="text/css" href="main.css">
-	<script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
-	<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js" ></script>
-	<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
 </head>
 
 <body>
@@ -20,96 +21,140 @@
 					</a>
 				</h1>
 
-				<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+				<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+					aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
 					<span class="navbar-toggler-icon"></span>
-				  </button>
+				</button>
 				<div class="collapse navbar-collapse" id="navbarNav">
 					<ul class="navbar-nav ml-auto">
 						<li class="nav-item"><a class="nav-link" href="menupage.html">Menu</a></li>
-						<li class="nav-item"><a class="nav-link" href="blogpage.html">Blog</a></li>
+						<li class="nav-item"><a class="nav-link" href="aboutpage.html">About</a></li>
 						<li class="nav-item"><a class="nav-link" href="contactpage.html">Contact</a></li>
 					</ul>
 				</div>
 
 			</nav>
 		</div>
-		
+
 	</section>
 	<section>
-		<div class="about__content">
-			<h1 class="about__page--title">Menu</h1>
+		<div class="menu__content">
+			<h1 class="menu__page--title">Our Offerings</h1>
 
-			<!-- <div class="row">
-				<div class="col-md-6">
-					<img src="img/lady.jpeg" class="about-image">
+			<div class="row row-cols-1 row-cols-md-3 g-4 menu__page--items">
+				<div class="col">
+					<div class="card h-100">
+						<img src="img/chicken-drumsticks.jpg" class="card-img-top" alt="grilled-chicken-drumsticks">
+						<div class="card-body">
+							<h5 class="card-title">Grilled Chicken</h5>
+							<h6 class="card-subtitle mb-2 text-body-secondary">$10.00</h6>
+							<p class="card-text">Juicy, flame-grilled chicken seasoned to perfection</p>
+						</div>
+					</div>
 				</div>
-
-				<div class="col-md-6">
-					<div class="intro">
-						
-							Hello world! Welcome to the Victory side. It's been a minute since I practised my HTML so here I am, doing the needful. In time, I shall be amazing at HTML, CSS and JavaScript and maybe I shall move on to other things afterwards.
-							<p>For now, here goes everything and more. Enjoy!</p>
-						
-					</div >
+				<div class="col">
+					<div class="card h-100">
+						<img src="img/meatpie.jpg" class="card-img-top card-img-fixed" alt="meatpies">
+						<div class="card-body">
+							<h5 class="card-title">Meatpie</h5>
+							<h6 class="card-subtitle mb-2 text-body-secondary">$8.00</h6>
+							<p class="card-text">Flaky pastry filled with savory seasoned beef, potatoes, and carrots
+							</p>
+						</div>
+					</div>
 				</div>
-				
-			</div> -->
-
-			<div class="container my-4">
-
-				<!--Grid row-->
-				<div class="row">
-			
-				  <!--Grid column-->
-				  <div class="col-lg-4 col-md-12 mb-4">
-			
-					<img src="img/chicken-drumsticks.jpg" class="img-fluid mb-4" alt="">
-			
-					<img src="img/meatpie.jpg" class="img-fluid mb-4" alt=""
-					  data-wow-delay="0.3s">
-			
-				  </div>
-				  <!--Grid column-->
-			
-				  <!--Grid column-->
-				  <div class="col-lg-4 col-md-6 mb-4">
-			
-					<img src="img/suya-hamburger.jpg" class="img-fluid mb-4" alt=""
-					  data-wow-delay="0.1s">
-			
-					<img src="img/puff-puff.jpg" class="img-fluid mb-4" alt=""
-					  data-wow-delay="0.4s">
-			
-				  </div>
-				  <!--Grid column-->
-			
-				  <!--Grid column-->
-				  <div class="col-lg-4 col-md-6 mb-4">
-			
-					<img src="img/meat-skewers.jpg" class="img-fluid mb-4" alt=""
-					  data-wow-delay="0.2s">
-			
-					<img src="img/powder-donuts.jpg" class="img-fluid mb-4" alt=""
-					  data-wow-delay="0.5s">
-			
-				  </div>
-				  <!--Grid column-->
-			
+				<div class="col">
+					<div class="card h-100">
+						<img src="img/puff-puff.jpg" class="card-img-top card-img-fixed" alt="puffpuff">
+						<div class="card-body">
+							<h5 class="card-title">Puffpuff</h5>
+							<h6 class="card-subtitle mb-2 text-body-secondary">$5.00</h6>
+							<p class="card-text">Light, fluffy fried dough balls with a hint of sweetness</p>
+							<p class="card-text"><small class="text-body-secondary">Vegan</small></p>
+						</div>
+					</div>
 				</div>
-				<!--Grid row-->
-			
-			  </div>
+				<div class="col">
+					<div class="card h-100">
+						<img src="img/suya-hamburger.jpg" class="card-img-top card-img-fixed" alt="suya burger">
+						<div class="card-body">
+							<h5 class="card-title">Suya Hamburger</h5>
+							<h6 class="card-subtitle mb-2 text-body-secondary">$8.00</h6>
+							<p class="card-text">A spicy twist on the classic beef patty grilled and served on a
+								brioche bun</p>
+						</div>
+					</div>
+				</div>
+				<div class="col">
+					<div class="card h-100">
+						<img src="img/meat-skewers.jpg" class="card-img-top card-img-fixed" alt="meat skewers">
+						<div class="card-body">
+							<h5 class="card-title">Meat Skewers</h5>
+							<h6 class="card-subtitle mb-2 text-body-secondary">$12.00</h6>
+							<p class="card-text">Tender, seasoned meat grilled on skewers</p>
+						</div>
+					</div>
+				</div>
+				<div class="col">
+					<div class="card h-100">
+						<img src="img/powder-donuts.jpg" class="card-img-top card-img-fixed" alt="powder donut">
+						<div class="card-body">
+							<h5 class="card-title">Powder Donut</h5>
+							<h6 class="card-subtitle mb-2 text-body-secondary">$5.00</h6>
+							<p class="card-text">Soft, fluffy donuts dusted with powdered sugar</p>
+							<p class="card-text"><small class="text-body-secondary">Vegetarian</small></p>
+						</div>
+					</div>
+				</div>
+				<div class="col">
+					<div class="card h-100">
+						<img src="img/quinoa cream salad.jpg" class="card-img-top card-img-fixed"
+							alt="quinoa cream salad">
+						<div class="card-body">
+							<h5 class="card-title">Quinoa Cream Salad</h5>
+							<h6 class="card-subtitle mb-2 text-body-secondary">$15.00</h6>
+							<p class="card-text">Hearty quinoa, tomato and fresh herbs tossed in a light
+								dressing</p>
+							<p class="card-text"><small class="text-body-secondary">Vegan</small></p>
+						</div>
+					</div>
+				</div>
+				<div class="col">
+					<div class="card h-100">
+						<img src="img/citrus salad.jpg" class="card-img-top card-img-fixed" alt="citrus joy salad">
+						<div class="card-body">
+							<h5 class="card-title">Citrus Joy Salad</h5>
+							<h6 class="card-subtitle mb-2 text-body-secondary">$15.00</h6>
+							<p class="card-text"> A blend of citrus and cranberry finished with a
+								zesty
+								dressing</p>
+							<p class="card-text"><small class="text-body-secondary">Vegan</small></p>
+						</div>
+					</div>
+				</div>
+				<div class="col">
+					<div class="card h-100">
+						<img src="img/garden salad.jpg" class="card-img-top card-img-fixed" alt="garden salad">
+						<div class="card-body">
+							<h5 class="card-title">Garden Whisper Salad</h5>
+							<h6 class="card-subtitle mb-2 text-body-secondary">$15.00</h6>
+							<p class="card-text"> Crisp greens and seasonal vegetables served fresh and full of
+								flavour</p>
+							<p class="card-text"><small class="text-body-secondary">Vegan</small></p>
+						</div>
+					</div>
+				</div>
+			</div>
 
 		</div>
 	</section>
 
-	
-
-	<div></div>
-	
 	<footer>@2018 Victory's Page</footer>
 
 	<script src="main.js"></script>
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+		integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+		crossorigin="anonymous"></script>
 </body>
 
 </html>
